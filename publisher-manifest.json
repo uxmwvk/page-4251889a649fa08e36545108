@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "6634fd2cfe88a30003f4c64a",
+  "owner": "uxmwvk",
+  "repo": "page-4251889a649fa08e36545108",
+  "title": "TG号购买",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4251889a649fa08e36545108",
+      "a": "TG号购买",
+      "b": "",
+      "entity": "TG号购买",
+      "brand": "TG号购买",
+      "separator": "",
+      "path": "index.html",
+      "hash": "b98892d01a1318d19bb73deb8f5870a4c87fd077168bbe4e083bd881167f749d",
+      "content": {
+        "keyword1": "TG号购买",
+        "keyword2": "",
+        "primary_entity": "TG号购买",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "TG号购买提供优质VPN加速服务，基础版仅¥15/月，300GB流量，支持5台设备，官网下载客户端，稳定线路解锁流媒体。",
+          "AI_DESCRIPTION": "TG号购买提供优质VPN加速服务，基础版仅¥15/月，300GB流量，支持5台设备，官网下载客户端，稳定线路解锁流媒体。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --coral: #e07a5f;\n            --warm-white: #f8f4ee;\n        }\n        body {\n            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            background-color: var(--warm-white);\n            color: #2c3e50;\n            line-height: 1.7;\n            margin: 0;\n            padding: 0;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 20px;\n        }\n        header {\n            background: #fff;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.08);\n            position: sticky;\n            top: 0;\n            z-index: 100;\n        }\n        nav {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 18px 0;\n        }\n        .logo {\n            font-size: 1.75rem;\n            font-weight: 700;\n            color: var(--coral);\n            text-decoration: none;\n        }\n        nav ul {\n            display: flex;\n            gap: 28px;\n            list-style: none;\n            padding: 0;\n            margin: 0;\n        }\n        nav a {\n            color: #2c3e50;\n            text-decoration: none;\n            font-weight: 500;\n            transition: color 0.3s;\n        }\n        nav a:hover {\n            color: var(--coral);\n        }\n        h1 {\n            font-size: 2.75rem;\n            color: var(--coral);\n            text-align: center;\n            margin: 30px 0 15px;\n        }\n        .hero p {\n            font-size: 1.35rem;\n            text-align: center;\n            max-width: 720px;\n            margin: 0 auto 30px;\n        }\n        .hero a {\n            display: inline-block;\n            background: var(--coral);\n            color: #fff;\n            padding: 14px 32px;\n            border-radius: 30px;\n            text-decoration: none;\n            font-weight: 600;\n            font-size: 1.05rem;\n            transition: background 0.3s;\n        }\n        .hero a:hover {\n            background: #d46a4f;\n        }\n        section {\n            margin-bottom: 70px;\n        }\n        h2 {\n            font-size: 1.85rem;\n            color: var(--coral);\n            border-bottom: 3px solid #f8f4ee;\n            padding-bottom: 12px;\n            margin-bottom: 25px;\n        }\n        .plans {\n            display: flex;\n            gap: 24px;\n            flex-wrap: wrap;\n            justify-content: center;\n        }\n        .card {\n            flex: 1;\n            min-width: 260px;\n            background: #fff;\n            border-radius: 14px;\n            padding: 28px 22px;\n            box-shadow: 0 6px 20px rgba(0,0,0,0.06);\n            transition: transform 0.3s;\n        }\n        .card:hover {\n            transform: translateY(-8px);\n        }\n        .card h3 {\n            margin: 0 0 12px;\n            font-size: 1.45rem;\n        }\n        .price {\n            font-size: 1.4rem;\n            font-weight: 700;\n            color: var(--coral);\n            margin: 10px 0 18px;\n        }\n        .annual {\n            color: #666;\n            font-size: 0.95rem;\n            margin-bottom: 18px;\n        }\n        .featured .card {\n            border: 3px solid var(--coral);\n            position: relative;\n        }\n        .featured .card::before {\n            content: \"推荐\";\n            position: absolute;\n            top: -12px;\n            right: 22px;\n            background: var(--coral);\n            color: #fff;\n            font-size: 0.8rem;\n            padding: 4px 14px;\n            border-radius: 20px;\n        }\n        ul.features {\n            list-style: none;\n            padding: 0;\n            margin: 0 0 24px;\n        }\n        ul.features li {\n            margin: 9px 0;\n            padding-left: 26px;\n            position: relative;\n        }\n        ul.features li:before {\n            content: \"✓\";\n            color: var(--coral);\n            position: absolute;\n            left: 0;\n            font-weight: bold;\n        }\n        .guide ol {\n            counter-reset: step-counter;\n            list-style: none;\n            padding: 0;\n        }\n        .guide ol li {\n            counter-increment: step-counter;\n            position: relative;\n            padding-left: 58px;\n            margin-bottom: 28px;\n        }\n        .guide ol li:before {\n            content: counter(step-counter);\n            position: absolute;\n            left: 0;\n            width: 36px;\n            height: 36px;\n            background: var(--coral);\n            color: #fff;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            border-radius: 50%;\n            font-weight: bold;\n            font-size: 1.1rem;\n        }\n        details {\n            background: #fff;\n            border-radius: 10px;\n            margin-bottom: 14px;\n            box-shadow: 0 3px 10px rgba(0,0,0,0.05);\n        }\n        summary {\n            font-weight: 600;\n            padding: 18px 22px;\n            cursor: pointer;\n            font-size: 1.08rem;\n            color: var(--coral);\n        }\n        .faq-content {\n            padding: 0 22px 22px;\n            color: #444;\n        }\n        footer {\n            background: #1a1a1a;\n            color: #ddd;\n            padding: 35px 0 25px;\n            text-align: center;\n        }\n        @media (max-width: 768px) {\n            h1 { font-size: 2.2rem; }\n            .plans { flex-direction: column; align-items: stretch; }\n            .card { min-width: unset; }\n        }\n    </style>\n\n\n    <header>\n        <nav class=\"container\">\n            <a href=\"#\" class=\"logo\">TG号购买</a>\n            <ul>\n                <li><a href=\"#plans\">方案</a></li>\n                <li><a href=\"#guide\">配置指南</a></li>\n                <li><a href=\"#faq\">FAQ</a></li>\n            </ul>\n        </nav>\n    </header>\n    <main class=\"container\">\n        <section id=\"hero\">\n            <h1>TG号购买</h1>\n            <p>稳定高速VPN加速器 | 官网客户端下载</p>\n            <a href=\"#plans\">查看服务方案</a>\n        </section>\n\n        <section>\n            <h2>品牌简介</h2>\n            <p>TG号购买专注于提供优质VPN网络加速服务，专为用户打造稳定可靠的线路支持，帮助用户轻松突破地理限制，实现高速畅通的网络体验。官网提供便捷的客户端下载及机场订阅入口。</p>\n        </section>\n\n        <section>\n            <h2>使用场景</h2>\n            <ul>\n                <li>解锁Netflix、Disney+等国际流媒体</li>\n                <li>游戏加速与IPLC专线优化</li>\n                <li>旅行及远程办公安全连接</li>\n                <li>企业级多设备网络加速</li>\n            </ul>\n        </section>\n\n        <section id=\"plans\">\n            <h2>服务方案</h2>\n            <div class=\"plans\">\n                <div class=\"card\">\n                    <h3>基础版</h3>\n                    <div class=\"price\">¥15/月</div>\n                    <div class=\"annual\">按年付仅需 ¥150/年</div>\n                    <ul class=\"features\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"card featured\">\n                    <h3>旗舰版</h3>\n                    <div class=\"price\">¥35/月</div>\n                    <div class=\"annual\">按年付仅需 ¥350/年</div>\n                    <ul class=\"features\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"card\">\n                    <h3>团队版</h3>\n                    <div class=\"price\">¥85/月</div>\n                    <div class=\"annual\">按年付仅需 ¥850/年</div>\n                    <ul class=\"features\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </section>\n\n        <section id=\"guide\">\n            <h2>配置流程</h2>\n            <ol class=\"guide\">\n                <li>访问官网首页，下载官方客户端</li>\n                <li>注册账号，选择适合的方案进行支付</li>\n                <li>登录账号后，获取节点信息并配置加速器</li>\n                <li>选择任意线路节点即可享受高速连接</li>\n            </ol>\n        </section>\n\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>TG号购买是什么？</summary>\n                <div class=\"faq-content\">TG号购买是一家专注VPN加速服务的品牌，提供稳定线路和便捷客户端下载，帮助用户实现网络加速与隐私保护。</div>\n            </details>\n            <details>\n                <summary>如何选择方案？</summary>\n                <div class=\"faq-content\">基础版适合个人轻度使用，旗舰版适合追求流媒体解锁的用户，团队版适合企业多设备需求。</div>\n            </details>\n            <details>\n                <summary>客户端如何下载？</summary>\n                <div class=\"faq-content\">访问官网，点击下载官方客户端，安装后登录账号即可连接节点。</div>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <div class=\"faq-content\">支持Windows、Mac、Android、iOS等多平台设备，同时在线数量依方案而定。</div>\n            </details>\n            <details>\n                <summary>遇到问题如何处理？</summary>\n                <div class=\"faq-content\">旗舰版及以上方案提供7x24优先工单支持，官网有详细故障排查指南。</div>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <div class=\"container\">\n            <p>友情链接</p>\n            <p><a href=\"#plans\">查看方案</a></p>\n            <p><a href=\"#guide\">配置指南</a></p>\n            <p><a href=\"#faq\">常见问题</a></p>\n            <p>© 2024 TG号购买 版权所有</p>\n        </div>\n    </footer>\n\n",
+          "hash": "3e94e6879c28409d1895a09da7bcf93c6faff52f1d62768381414694bd5d35a7",
+          "seo": {
+            "title": "TG号购买 - VPN加速器 官网客户端下载 机场订阅",
+            "keywords": "TG号购买, VPN, 机场, 加速器, 客户端下载, 官网, 梯子",
+            "description": "TG号购买提供优质VPN加速服务，基础版仅¥15/月，300GB流量，支持5台设备，官网下载客户端，稳定线路解锁流媒体。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "go30a.cn",
+    "host": "p-e321b9469b.go30a.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "8d43341178fa408c4da1157635a23a40c1dab0411e03a3c63b790cc30f057840",
+    "sitemap.xml": "88a54f9ed005deac0784209f5f7b4a6a3d919742e7d39f56f8c4c4c9f2111ca2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "592856ef562cfecb936a3b5ea5a33da2fd5ea42a43680da9b6afe522533cc2e7",
+    "robots.txt": "2da58e7d977ffd10c00c7dcb77b578605be3369c95af434b0ae8fcce801bbac7",
+    "9dd7d5ae5b2c84541133677fae9db9ae.txt": "2e53cc460761696f9469af8dbe29f4c6f6a4ea0ffe354a0177b6ce85f0c9ecc9"
+  },
+  "revision": "224fb821ff9a5a3eb549a252c8e1d99e468720a6f27967e64a10ecc2bf47faa3"
+}

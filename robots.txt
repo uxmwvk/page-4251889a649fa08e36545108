@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-e321b9469b.go30a.cn/sitemap.xml
